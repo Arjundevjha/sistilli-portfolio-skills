@@ -1,0 +1,29 @@
+{
+  "name": "sistilli-portfolio-skills",
+  "version": "1.0.0",
+  "description": "Anthony Sistilli Developer Portfolio Skills Suite — The complete rubric, automated audit engine, and architectural patterns to build and score Tier S (28+) developer portfolios.",
+  "main": "bin/sistilli.js",
+  "bin": {
+    "sistilli": "./bin/sistilli.js"
+  },
+  "keywords": [
+    "anthony-sistilli",
+    "portfolio",
+    "developer-portfolio",
+    "agent-skills",
+    "superpowers",
+    "resume",
+    "hireability",
+    "web-design",
+    "nextjs",
+    "tailwind"
+  ],
+  "author": "Antigravity Engineering",
+  "license": "MIT",
+  "scripts": {
+    "audit": "node bin/sistilli.js audit",
+    "roast": "node bin/sistilli.js roast",
+    "stats": "node bin/sistilli.js stats",
+    "test": "python3 -m unittest discover tests"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "total_evaluated": 225,
+  "total_database_rows": 230,
+  "total_score": {
+    "mean": 18.27,
+    "median": 18.5,
+    "min": 5.0,
+    "max": 30.0,
+    "stdev": 4.99
+  },
+  "hireability": {
+    "mean": 5.56,
+    "median": 6.0,
+    "min": 0.0,
+    "max": 10.0,
+    "percentage_above_8_5": 8.9
+  },
+  "aesthetic": {
+    "mean": 6.05,
+    "median": 6.0,
+    "min": 0.0,
+    "max": 10.0,
+    "percentage_above_8_5": 12.0
+  },
+  "creativity": {
+    "mean": 6.63,
+    "median": 6.5,
+    "min": 0.0,
+    "max": 10.0,
+    "percentage_above_8_5": 16.9
+  },
+  "tiers": {
+    "tier_s_27_to_30": 11,
+    "tier_a_23_to_26_5": 33,
+    "tier_b_18_to_22_5": 79,
+    "tier_c_13_to_17_5": 74,
+    "tier_f_below_13": 28
+  }
+}
