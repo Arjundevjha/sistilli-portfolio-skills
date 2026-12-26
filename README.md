@@ -3,7 +3,7 @@
 > **The definitive agent skills suite and automated evaluation engine for building Anthony Sistilli–approved, Tier S developer portfolios.**  
 > Calibrated against Anthony Sistilli's public dataset of **230+ stream reviews**, 14 video roast transcripts, and the official 30-point scoring formula.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 [![Skills Standard](https://img.shields.io/badge/AgentSkills.io-Compatible-blue.svg)](https://agentskills.io)
 [![Dataset](https://img.shields.io/badge/Database-230%2B%20Portfolios-purple.svg)](data/sistilli_230_portfolios.json)
 [![Starter Template](https://img.shields.io/badge/Starter%20Template-Tier%20S%20(30%2F30)-success.svg)](templates/starter-portfolio)
