@@ -19,7 +19,7 @@
     "tailwind"
   ],
   "author": "Antigravity Engineering",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "audit": "node bin/sistilli.js audit",
     "roast": "node bin/sistilli.js roast",
